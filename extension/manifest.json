@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Bing Points Auto Search",
+  "version": "1.0.0",
+  "description": "自动在 cn.bing.com 上执行多次搜索以获取积分。",
+  "action": {
+    "default_title": "开始自动搜索",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["tabs", "scripting"],
+  "host_permissions": ["https://cn.bing.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://cn.bing.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
