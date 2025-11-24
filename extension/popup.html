@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bing 积分助手</title>
+    <style>
+      body {
+        min-width: 260px;
+        font-family: sans-serif;
+        margin: 0;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 16px;
+        margin: 0 0 8px;
+      }
+      #start {
+        display: inline-block;
+        padding: 8px 12px;
+        background-color: #0067c0;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+      #start:disabled {
+        background-color: #7aa7d6;
+        cursor: not-allowed;
+      }
+      #status {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #333;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>自动搜索 35 次</h1>
+    <button id="start">开始运行</button>
+    <div id="status">请在 cn.bing.com 页面上点击开始。</div>
+    <script src="popup.js"></script>
+  </body>
+</html>
